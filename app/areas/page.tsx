@@ -1,8 +1,6 @@
 import { listings } from "@/lib/listings";
-import { nextTick } from "process";
-import { setTimeout } from "timers/promises";
 
-// TODO (Task 4c): rebuild this page at most once every hour.
+export const revalidate = 3600;
 
 export default function AreasPage() {
   // setTimeout()

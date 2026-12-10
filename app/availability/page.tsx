@@ -1,6 +1,4 @@
-// TODO (Task 4c): this page must be rendered fresh on every request.
-
-import { render } from "react-dom";
+export const dynamic = "force-dynamic";
 
 export default function AvailabilityPage() {
   

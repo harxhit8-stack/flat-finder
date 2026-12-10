@@ -1,6 +1,6 @@
 "use client";
 
-export default function AreaMap({ region }: { region: string }) {
-  return <div className="map-box">Map of {region}</div>;
+export default function MapBox({ area }: { area: string }) {
+  return <div className="map-box">Map of {area}</div>;
 }
 
