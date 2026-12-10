@@ -10,6 +10,8 @@ export default function FlatCard({ listing }: Props) {
   return (
     <div className="card">
       <div className="photo">
+        
+       
         {/* TODO (Task 4a): replace this <img> with the Image component from next/image. */}
         <img src={listing.photo} alt={listing.title} />
       </div>

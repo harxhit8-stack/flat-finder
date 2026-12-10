@@ -11,14 +11,19 @@ export default function SearchList({ listings }: Props) {
   const [query, setQuery] = useState("");
 
   // TODO (Task 2b): keep only the listings whose area matches the search text.
-  const visible = listings;
+  const visible = listings.filter((t) => t.area.toLowerCase().includes(query.toLowerCase()));
+
 
   return (
     <div>
       <input
         className="search"
         placeholder="Search by area"
-      />
+        value={query}
+        onChange={(e) => setQuery(e.target.value)}
+      />{visible.length === 0 && (
+        <p>No flats found.. </p>
+      )}
       {/* TODO (Task 2a): connect the input to the query state. */}
       {/* TODO (Task 2c): show No flats found when nothing matches. */}
       <div className="grid">

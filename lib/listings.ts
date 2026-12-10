@@ -26,5 +26,5 @@ export function getListing(id: string): Listing | undefined {
 
 // TODO (Task 1b): return only the listings whose rent is less than or equal to max.
 export function underBudget(list: Listing[], max: number): Listing[] {
-  return list;
+  return list
 }
